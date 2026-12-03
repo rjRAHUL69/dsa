@@ -1,3 +1,4 @@
+// counting the frequency of each element
 #include<iostream>
 #include<vector>
 using namespace std;
@@ -12,12 +13,11 @@ int main(){
 
     }
 
-    cin >> n;
-    if (0<=n<=13){
-        cout<< freq[n]<<"\n";
-
+  
+    for (int j=0;j<freq.size();j++){
+        if (freq[j] != 0){
+            cout << j<< " ="<<freq[j]<<"\n";
+        }
     }
-    else{
-        cout << "error"<<"\n";
-    }
+    
 }
